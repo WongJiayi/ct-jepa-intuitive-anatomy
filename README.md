@@ -52,4 +52,4 @@ obtain them under their own terms.
 
 ## TODO before public release
 - [ ] Null re-synthesis for the benchmark relies on a tokenizer / refiner that is not public: release the null volumes or a fallback
-- [ ] LICENSE, environment file, end-to-end smoke test, citation
+- [ ] Environment file, end-to-end smoke test, citation (code: MIT, see LICENSE; weights trained on CT-RATE: non-commercial)
