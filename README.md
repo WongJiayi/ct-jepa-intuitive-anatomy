@@ -49,7 +49,3 @@ python e0_confusion.py --ckpt runs/full_b_jepa/ckpt_last.pt --out runs/e0/full_b
 ## Data
 CT-RATE (https://huggingface.co/datasets/ibrahimhamamci/CT-RATE) and NLST (via NCI IDC / CDAS) are not redistributed;
 obtain them under their own terms.
-
-## TODO before public release
-- [ ] Null re-synthesis for the benchmark relies on a tokenizer / refiner that is not public: release the null volumes or a fallback
-- [ ] Environment file, end-to-end smoke test, citation (code: MIT, see LICENSE; weights trained on CT-RATE: non-commercial)
